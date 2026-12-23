@@ -1,2 +1,14 @@
-# Agile_Team_Repository
-Mini project for agile practical
+#Agile Team Mini Project
+##Project Description
+this project is developed as part of an Agile practical assignment to understand collaboration and version control
+##Team Members
+-Student A
+-Student B
+-Student C
+##Tool Used
+-GitHub
+-Agile Board
+-Markdown
+##Branching Strategy
+-main stable code
+-feature branches:individual features
